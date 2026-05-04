@@ -1,0 +1,15 @@
+<svg width="520" height="320" viewBox="0 0 520 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="74" y1="204" x2="445" y2="258"><stop stop-color="#FFC05B"/><stop offset=".55" stop-color="#C87523"/><stop offset="1" stop-color="#7E3517"/></linearGradient>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="86" y1="124" x2="439" y2="204"><stop stop-color="#FFFFFF"/><stop offset=".52" stop-color="#F6F5E9"/><stop offset="1" stop-color="#DCDDD4"/></linearGradient>
+    <filter id="s" filterUnits="userSpaceOnUse" x="34" y="58" width="456" height="236"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#45100C" flood-opacity=".35"/></filter>
+  </defs>
+  <g filter="url(#s)" transform="rotate(-8 260 160)">
+    <path d="M64 198c22-48 94-62 177-50l188 28c51 7 60 36 20 58-49 28-255 54-336 29-37-12-62-35-49-65Z" fill="url(#a)"/>
+    <path d="M83 158c34-51 125-73 230-66 79 5 145 29 153 63 9 39-38 60-140 67-139 10-285 5-243-64Z" fill="url(#b)"/>
+    <g fill="#1A2E78"><circle cx="124" cy="154" r="15"/><circle cx="169" cy="131" r="13"/><circle cx="213" cy="175" r="14"/><circle cx="268" cy="142" r="16"/><circle cx="319" cy="184" r="13"/><circle cx="372" cy="145" r="15"/><circle cx="420" cy="175" r="13"/></g>
+    <g fill="#D7D9E1"><circle cx="144" cy="184" r="6"/><circle cx="242" cy="126" r="6"/><circle cx="347" cy="172" r="6"/></g>
+    <path d="M335 78c8-26 29-40 49-33 4 27-12 52-38 64-7-8-11-18-11-31Z" fill="#2D8A38"/>
+    <path d="M367 83c14-21 36-29 53-18-1 26-21 47-47 52-6-9-8-20-6-34Z" fill="#51AA4D"/>
+  </g>
+</svg>

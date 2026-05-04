@@ -1,0 +1,47 @@
+<svg width="760" height="520" viewBox="0 0 760 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pastry" x1="122" y1="335" x2="640" y2="432" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4B94B"/>
+      <stop offset=".52" stop-color="#C87524"/>
+      <stop offset="1" stop-color="#8D3E18"/>
+    </linearGradient>
+    <linearGradient id="pastryTop" x1="148" y1="285" x2="632" y2="362" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE08B"/>
+      <stop offset=".55" stop-color="#D9902D"/>
+      <stop offset="1" stop-color="#A7521C"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="168" y1="170" x2="642" y2="314" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7B4D2"/>
+      <stop offset=".52" stop-color="#DF6A9C"/>
+      <stop offset="1" stop-color="#C43266"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="185" y1="204" x2="612" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD5E7"/>
+      <stop offset=".72" stop-color="#FF88B2"/>
+      <stop offset="1" stop-color="#EF5A89"/>
+    </linearGradient>
+    <filter id="shadow" x="52" y="54" width="660" height="438" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="30" stdDeviation="24" flood-color="#3A0805" flood-opacity=".38"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" transform="rotate(-10 380 260)">
+    <path d="M96 317C107 279 165 264 238 270L622 305C672 310 692 341 664 370C636 399 571 416 474 426L207 455C130 463 78 396 96 317Z" fill="url(#pastry)"/>
+    <path d="M129 297C167 257 254 254 374 267L605 291C654 296 665 326 621 348C546 385 300 408 188 389C121 377 97 330 129 297Z" fill="url(#pastryTop)"/>
+    <path d="M111 260C154 207 242 175 350 160C462 143 606 151 647 206C674 243 663 296 603 317C542 339 399 338 282 332C160 326 75 304 111 260Z" fill="url(#cream)"/>
+    <path d="M149 254C195 225 304 198 453 198C526 198 594 203 611 218C628 234 614 250 569 255C439 271 267 300 172 291C126 287 117 274 149 254Z" fill="url(#shine)" opacity=".95"/>
+    <path d="M305 145C330 115 372 121 386 153C400 184 376 222 335 223C293 223 280 176 305 145Z" fill="#C91745"/>
+    <path d="M349 134C356 99 381 78 407 82C421 113 408 153 379 170C366 162 356 149 349 134Z" fill="#2F8B37"/>
+    <path d="M389 143C402 111 431 94 456 104C460 139 439 174 405 183C395 174 389 160 389 143Z" fill="#45A74B"/>
+    <path d="M490 207C513 202 535 207 538 221C541 235 521 246 495 246C473 246 459 239 461 227C463 216 473 210 490 207Z" fill="#BA0F3F"/>
+    <path d="M417 250C445 246 468 252 470 266C472 281 449 290 421 288C398 286 384 279 386 267C388 257 400 253 417 250Z" fill="#C01746"/>
+    <g fill="#84351F" opacity=".72">
+      <circle cx="236" cy="256" r="6"/><circle cx="322" cy="231" r="5"/><circle cx="395" cy="286" r="6"/><circle cx="548" cy="249" r="5"/><circle cx="586" cy="205" r="5"/><circle cx="459" cy="229" r="4"/>
+    </g>
+    <g fill="#F8EFE8">
+      <circle cx="244" cy="296" r="10"/><circle cx="517" cy="283" r="11"/><circle cx="584" cy="266" r="9"/><circle cx="370" cy="215" r="8"/>
+    </g>
+    <g fill="#B90E38">
+      <circle cx="191" cy="219" r="16"/><circle cx="213" cy="236" r="10"/><circle cx="228" cy="205" r="11"/><circle cx="260" cy="230" r="12"/>
+    </g>
+  </g>
+</svg>
